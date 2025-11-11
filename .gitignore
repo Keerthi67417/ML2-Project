@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+
+# Backend virtual env
+backend/venv/
+
+# Models and artifacts
+*.joblib
+
+# Node/React
+frontend/node_modules/
+frontend/build/
+
+# OS/IDE
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Misc
+coverage/

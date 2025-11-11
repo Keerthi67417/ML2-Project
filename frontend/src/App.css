@@ -1,0 +1,46 @@
+.App {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px;
+}
+
+h1 {
+  margin-bottom: 16px;
+}
+
+.canvas-container {
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  padding: 8px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.controls {
+  margin-top: 16px;
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #1976d2;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover { background: #1565c0; }
+button:active { background: #0d47a1; }
+
+.prediction {
+  margin-top: 16px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: #f1f8e9;
+  color: #2e7d32;
+  border: 1px solid #c5e1a5;
+}
